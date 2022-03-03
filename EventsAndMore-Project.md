@@ -1,1 +1,4 @@
-Welcome to the EventsAndMore-Project wiki!
+### Sprint Planing
+### Daily Meeting
+### Sprint Review
+### Sprint Retrospective
