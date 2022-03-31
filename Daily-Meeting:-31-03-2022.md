@@ -12,7 +12,7 @@
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
 | _P1_ | _Realizar una solicitud_ | _Dani_ | _Tenemos el tamaño de stand en el modelo "Stand" pero no es el sitio correcto._|
-|_P2_| _División del proyecto_|_Todos_|_Predecimos que todas las vistas en un mismo fichero a la larga tendremos problemas a la hora de mergear| 
+|_P2_| _División del proyecto_|_Todos_|_Predecimos que todas las vistas en un mismo fichero a la larga tendremos problemas a la hora de mergear_| 
 
 
 ## Actions
