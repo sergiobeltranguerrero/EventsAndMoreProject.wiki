@@ -2,30 +2,40 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Dani Bistuer  | Developer  |
+| Adriá Rojas   | Developer  | 
+| Marc Farran  | Developer  |  
+| Sergio Beltrán |  Developer |  
+| Sergio Beltrán |  Scrum Master |  
 
 ## Retrospective Overview 
 
 | Team Member  | Issue Found  |  
 |---|---|
-| XXXXX  | Description of the identified issue in the team/management/development  |   
-| XXXXX |  Description of the identified issue in the team/management/development |  
-| XXXXX |  Description of the identified issue in the team/management/development |
+| Dani Bistuer  | Se han perdido lineas de código por culpa de hacer los merge mal. |   
+| Sergio Beltrán |  No se han usado los decoradores en las vistas. |  
+| Dani Bistuer |  Revisar la implementación de los decoradores. |
+| Marc Farran  | Mejorar los errores de usabilidad. |
+| Dani Bistuer | El filtro de eventos no es intuitivo. |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Action 1  | Revisar los merge y encontrar los datos que se han perdido  |   
+| Action 2 |  Encontrar las vistas que no tienen los decoradores  |  
+| Action 3 |  Rectificar los decoradores  |
+| Action 4 |  Cambiar la coloración de los botones  |
+| Action 5 |  Simplificar el filtro  |
+
+
 
 ## Next Sprint Team Organization
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Dani Bistuer  | Developer  |
+| Adriá Rojas   | Developer  | 
+| Marc Farran  | Developer  |  
+| Sergio Beltrán |  Developer |  
+| Sergio Beltrán |  Scrum Master |  
