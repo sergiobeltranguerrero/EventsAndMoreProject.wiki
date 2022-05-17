@@ -7,6 +7,8 @@
 * [31-03-2022](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Daily-Meeting:-31-03-2022)
 * [05-05-2022](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Daily-Meeting:-05-05-2022)
 * [10-05-2022](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Daily-Meeting:-10-05-2022)
+* [12-05-2022](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Daily-Meeting:-12-05-2022)
+* [17-05-2022](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Daily-Meeting:-17-05-2022)
 ## Sprint Review
 ## Sprint Retrospective
 * [Sprint 1](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Sprint-Retrospective-(26-04-2022))
