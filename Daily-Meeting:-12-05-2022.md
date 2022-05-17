@@ -21,7 +21,7 @@
 |---|---|---|---|
 | T | Añadir una correcta visualización para el datepicker(selector de fechas) | _Dani_ | 12-05-2022 |
 | I | Implementar la lista de servicios que solicita el organizador | Sergio | 17/05/2022 | 
-| I | Revisar la lista de servicios para el organizador | 19/05/2022 |
+| I | Revisar la lista de servicios para el organizador | Marc | 19/05/2022 |
 
 
 T: Task
