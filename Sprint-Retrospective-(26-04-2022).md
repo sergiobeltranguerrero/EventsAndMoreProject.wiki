@@ -38,4 +38,4 @@
 | Adriá Rojas   | Developer  | 
 | Marc Farran  | Developer  |  
 | Sergio Beltrán |  Developer |  
-| Sergio Beltrán |  Scrum Master |  
+| Dani Bistuer |  Scrum Master |  
