@@ -15,6 +15,7 @@
 ## Sprint Review
 ## Sprint Retrospective
 * [Sprint 1](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Sprint-Retrospective-(26-04-2022))
+* [Sprint 2](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Sprint-Retrospective-(24-05-2022))
 
 
 ## UML
