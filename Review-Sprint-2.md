@@ -24,7 +24,6 @@
 
 ![burn-up](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/blob/main/burn-up.png)
 
-[DESCRIPTION GOES HERE]
 
 ## Client Improvements
 
