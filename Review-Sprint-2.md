@@ -2,9 +2,9 @@
 
 | Action                 | Brief Description | Completed |
 | ---------------------- | ----------------- | --------- |
-| Overall Action 1 Title | Task Description  | [Yes/No]  |
-|                        |                   |           |
-|                        |                   |           |
+| Nuevo evento | Pantalla creación nuevo evento| [Yes/No]  |
+| Aprobación/Denegación solicitud servicios | Pantalla para aprobar denegar las solicitudes de servicio | Yes |
+| Aprobación del evento | Pantalla para el gestor para la aprobación/denegación  | Yes |
 
 ## Burn-down Graph
 
@@ -22,7 +22,7 @@
 
 [IMAGE GOES HERE]
 
-![image name](https://media.milesdefiestas.com/galeria/articulos/gafas-con-nariz-cejas-y-bigote_14025_1.jpg)
+![burn-up](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/blob/main/burn-up.png)
 
 [DESCRIPTION GOES HERE]
 
@@ -33,5 +33,8 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Client Improvement          | **Description**  |
 | --------------------------- | ---------------- |
 | Client Improvement Action 1 | Task Description |
+| Botones de Aceptar y denegar | Para aceptar o denegar solicitudes de evento poner un sucess de aceptar y uno de denegar |
+| Pantalla usuarios de servicios adicionales y incidencias | Mostrar que trabajador esta asignado a cada incidencia |
+|                             |                  |
 |                             |                  |
 |                             |                  |
