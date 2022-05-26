@@ -18,10 +18,12 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| Sergio Beltran  | Crear un decorador genérico para los usuarios  |   
-| Sergio Beltran  | Solicitar servicios como organizador  |
-| Marc Farran |  Revistar los servicios adicionales solicitados por el organizador |  
-| Adria Rojas |  Aceptar o denegar solicitudes por parte del organizador |  
-| Adria Rojas |  Poder resolver incidencias por parte del departamento de servicios adicionales | 
-| Daniel Bistuer |  Solicitud de nuevo evento del organizador | 
-| Daniel Bistuer |  Ver solicitudes y aceptar o denegar por parte del gestor de solicitudes | 
+| Sergio Beltran  | Generar y visualizar informe mensual  |   
+| Marc Farran |  Añadir gastos mensuales en el producto |  
+| Marc Farran |  Realizar enquestas para los visitantes  | 
+| Adria Rojas |  Ver respuestas enquestas para gestor solicitudes y departamento facturacion |  
+| Adria Rojas |  Cambiar estado de facturacion como presonal dirección | 
+| Adria Rojas |  Realizar enquestas para los visitantes  | 
+| Daniel Bistuer |  Ver los eventos y stands para los visitantes | 
+| Daniel Bistuer |  Ver los eventos para el personal de direccion para la facturacion | 
+| Daniel Bistuer |  Ver los clientes de cada evento | 
