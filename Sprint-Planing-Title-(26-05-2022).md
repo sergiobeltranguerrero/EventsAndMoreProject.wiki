@@ -2,10 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Sergio Beltran  | Developer  | 
+| Sergio Beltran  | Front-End Expert | 
 | Adria Rojas | Developer  |  
-| Marc Farran |  Front-End Expert |  
-| Daniel Bistuer |  Scrum Master |  
+| Marc Farran | Scrum Master |  
+| Daniel Bistuer | Developer |  
 
 
 
