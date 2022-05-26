@@ -11,8 +11,7 @@
 
 ## Spring Planing Overview
 
-![Sprint 3](https://user-images.githubusercontent.com/43273980/166891017-a57ef3bd-aef1-47d1-88f1-80a91fc3e041.png)
-
+![Sprint 3](https://user-images.githubusercontent.com/39986028/170460507-42ace1d1-edd0-426c-86c7-35ade73a3d27.PNG)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
