@@ -3,7 +3,7 @@
 ## Sprint Planing
 * [Sprint Planning example](https://github.com/sergiobeltranguerrero/EventsAndMore-Project/wiki/Sprint-Planning-example)
 * [Sprint 2](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Sprint-Planing-Title-(28-04-2022))
-* [Sprint 2](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Sprint-Planing-Title-(28-04-2022))
+* [Sprint 3](https://github.com/sergiobeltranguerrero/EventsAndMoreProject/wiki/Sprint-Planing-Title-(26-05-2022))
 
 ## Daily Meeting
 #### Sprint 1
