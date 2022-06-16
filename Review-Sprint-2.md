@@ -31,9 +31,5 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement          | **Description**  |
 | --------------------------- | ---------------- |
-| Client Improvement Action 1 | Task Description |
 | Botones de Aceptar y denegar | Para aceptar o denegar solicitudes de evento poner un sucess de aceptar y uno de denegar |
 | Pantalla usuarios de servicios adicionales y incidencias | Mostrar que trabajador esta asignado a cada incidencia |
-|                             |                  |
-|                             |                  |
-|                             |                  |
