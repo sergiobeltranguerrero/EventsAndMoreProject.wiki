@@ -22,7 +22,6 @@
 
 [IMAGE GOES HERE]
 
-![image name](
 ![Total i Sprint](https://user-images.githubusercontent.com/39986028/174139874-fba3e259-a16a-42d2-b7b5-677aae299e06.png))
 
 [DESCRIPTION GOES HERE]
