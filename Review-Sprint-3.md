@@ -12,7 +12,7 @@
 
 [IMAGE GOES HERE]
 
-![image name](https://media.milesdefiestas.com/galeria/articulos/gafas-con-nariz-cejas-y-bigote_14025_1.jpg)
+![Burn-down](https://user-images.githubusercontent.com/39986028/174142674-b418a010-02fa-47e3-9722-61cd6cd2e2f5.png)
 
 [DESCRIPTION GOES HERE]
 
