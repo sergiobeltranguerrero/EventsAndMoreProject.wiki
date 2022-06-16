@@ -30,6 +30,8 @@
 
 For the conclusions we need to reflect improvement points reflected by our customer.
 
+Como no se ha hecho una reunion con el cliente en este sprint no hemos recibido ningun improvement point y este apartado no puede ser modificado.
+
 | Client Improvement          | **Description**  |
 | --------------------------- | ---------------- |
 | Client Improvement Action 1 | Task Description |
