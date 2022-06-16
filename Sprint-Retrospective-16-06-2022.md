@@ -1,24 +1,27 @@
-# Sprint Retrospective: 24/05/2022
+# Sprint Retrospective: 16-06-2022
 
 | Assistant  | Role  |  
 |---|---|
 | Dani Bistuer  | Developer  |
 | Adriá Rojas   | Developer  | 
-| Marc Farran  | Developer  |  
+| Marc Farran  | Scrum Master|  
 | Sergio Beltrán |  Developer |  
-| Dani Bistuer |  Scrum Master |  
+| Marc Farran |  Developer |  
 
 ## Retrospective Overview 
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Sergio | falta la creacion de usuario organizador de evento |
+| Sergio | Falta pulir y automatizar la generación de facturas y informes |
+| Dani | Falta validación de Organizador de eventos en las solicitudes de stands |
+| Marc | Falta la automatización de la asignación de servicios adicionales a un evento que a sido aceptado |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Botones de Aceptar y denegar  | Para aceptar o denegar solicitudes de evento poner un sucess de aceptar y uno de denegar |
+| Automatización asignación de servicios  | Para que tan buen punto un evento sea aceptado el cliente pueda seleccionar los servicios |
+| Check para cada validación  | Tanto gestor de solicitudes y organizador de eventos aprueban la solicitud de un cliente |
 
 
 
