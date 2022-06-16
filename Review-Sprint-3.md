@@ -2,9 +2,9 @@
 
 | Action                 | Brief Description | Completed |
 | ---------------------- | ----------------- | --------- |
-| Overall Action 1 Title | Task Description  | [Yes/No]  |
-| Facturación de los clientes| Task Description  | [Yes/No]  |
-|                        |                   |           |
+| Facturación de los clientes| Pantalla para mostrar la facturación de un cliente para un evento. | Yes  |
+| Encuestas de los clientes | Pantalla para ver las encuestas respuestas por los clientes         | Yes |
+| Facturación mensual| Pantalla para mostrar la facturación de la empresa de forma mensual para ver los beneficios. | Yes  |
 
 ## Burn-down Graph
 
